@@ -1360,6 +1360,13 @@ h3 {
 }
 .stories__social-item {
   margin: 0;
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+}
+.stories__social-image {
+  width: 26px;
+  height: 26px;
 }
 .stories__social-link {
   position: relative;
